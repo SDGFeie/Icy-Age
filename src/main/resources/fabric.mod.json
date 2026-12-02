@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "icy-age",
+	"version": "${version}",
+	"name": "Icy Age",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"SDGFeie"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/icy-age",
+		"sources": "https://github.com/SDGFeie/Icy-Age",
+		"issues": "https://github.com/SDGFeie/Icy-Age/issues"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.discord": "https://discord.gg/tvDG4wwbVX"
+			}
+		}
+	},
+	"license": "MIT",
+	"icon": "assets/icy-age/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.sdgfeie.icyage.IcyAge"
+		],
+		"client": [
+			"net.sdgfeie.icyage.IcyAgeClient"
+		],
+		"fabric-datagen": [
+			"net.sdgfeie.icyage.IcyAgeDataGenerator"
+		]
+	},
+	"mixins": [
+		"icy-age.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
