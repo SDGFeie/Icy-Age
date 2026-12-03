@@ -3,7 +3,7 @@
 	"id": "icy-age",
 	"version": "${version}",
 	"name": "Icy Age",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Transforms the world to the ice age. Making it always snow and every block to be covered in ice.",
 	"authors": [
 		"SDGFeie"
 	],

@@ -1,13 +1,25 @@
 {
-	"required": true,
-	"package": "net.sdgfeie.icyage.mixin",
-	"compatibilityLevel": "JAVA_17",
-	"mixins": [
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
-	}
+  "required": true,
+  "package": "net.sdgfeie.icyage.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AbstractBlockMixin",
+    "BiomeMixin",
+    "BlockMixin",
+    "BoatEntityMixin",
+    "ExperienceOrbEntityMixin",
+    "FlyingEntityMixin",
+    "ItemEntityMixin",
+    "LivingEntityMixin",
+    "WallBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "BlockModelsMixin"
+  ]
 }
